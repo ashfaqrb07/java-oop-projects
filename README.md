@@ -22,6 +22,10 @@ java ZakatCalculator
 
 **Expense tracker**
 
+Download [`expense-tracker/download/ExpenseTracker.jar`](expense-tracker/download/ExpenseTracker.jar) and double-click it, or run `java -jar ExpenseTracker.jar`. You need Java 8 or newer installed.
+
+To build it from source:
+
 ```bash
 cd expense-tracker
 javac -d out src/tracker/*.java
